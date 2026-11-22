@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "calculator"
+dynamic = ["version"]
+description = "Calculator module"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "fgr", email = "fgr@exemple.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "build",
+    "twine",
+]
+
+[tool.hatch.version]
+path = "src/calculator/__init__.py"
+
+[project.urls]
+Homepage = "https://github.com/fredericgerardhepl/calculator.git"
+Issues = "https://github.com/fredericgerardhepl/calculator/issues"
