@@ -1,7 +1,7 @@
 """ Calculator methods """
 
 __version__ = "0.1.0"
-__all__ = ["add", "sub", "mul", "div"]
+__all__ = ["add", "sub", "mul", "div", "racineCarree"]
 
 
 def add(a: float, b: float) -> float:
@@ -24,3 +24,9 @@ def div(a: float, b: float) -> float:
         raise ZeroDivisionError("Division par zéro impossible.")
 
     return a / b
+
+def racineCarree(float nb) -> float:
+     if nb < 0:
+	raise valueError("La racine carrée d'un nombre négatif est impossible.")
+	
+     return nb ** 0.5

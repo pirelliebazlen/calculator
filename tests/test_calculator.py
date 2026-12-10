@@ -30,6 +30,11 @@ def test_div():
         div(10, 0)
     assert "Division par zéro impossible." == str(exc_info.value)
 
+def test_racineCarree():
+    assert racineCarree(25) == 5
+    assert racineCarree(9) == 3
+	
+
 @pytest.mark.parametrize(
     "a, b, expected",
     [
@@ -40,3 +45,7 @@ def test_div():
 def test_add_floats(a, b, expected):
     """ add floats validation """
     assert add(a, b) == pytest.approx(expected)
+
+def test_racineCarree_negative():
+    with pytest.raises(ValueError):
+	racineCarree(-10)
