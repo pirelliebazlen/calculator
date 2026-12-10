@@ -1,7 +1,8 @@
 """ Calculator Pytest """
 
 import pytest
-from calculator import add, mul, sub, div
+import math
+from calculator import add, mul, sub, div, sin
 
 
 def test_add():
@@ -29,6 +30,12 @@ def test_div():
     with pytest.raises(ZeroDivisionError) as exc_info:
         div(10, 0)
     assert "Division par zéro impossible." == str(exc_info.value)
+
+def test_sin():
+    assert pytest.approx(sin(0)) == 0
+    assert pytest.approx(sin(math.pi / 2)) == 1
+    assert pytest.approx(sin(math.pi)) == 0
+    assert pytest.approx(sin(3 * math.pi / 2)) == -1
 
 @pytest.mark.parametrize(
     "a, b, expected",

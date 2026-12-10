@@ -1,7 +1,8 @@
 """ Calculator methods """
+import math
 
-__version__ = "0.1.0"
-__all__ = ["add", "sub", "mul", "div"]
+__version__ = "0.2.0"
+__all__ = ["add", "sub", "mul", "div", "sin"]
 
 
 def add(a: float, b: float) -> float:
@@ -24,3 +25,7 @@ def div(a: float, b: float) -> float:
         raise ZeroDivisionError("Division par zéro impossible.")
 
     return a / b
+
+def sin(nb: float):
+    return math.sin(nb)
+	
