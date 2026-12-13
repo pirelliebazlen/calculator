@@ -2,7 +2,7 @@
 import math
 
 __version__ = "0.2.0"
-__all__ = ["add", "sub", "mul", "div", "sin"]
+__all__ = ["add", "sub", "mul", "div","sin", "racineCarree"]
 
 
 def add(a: float, b: float) -> float:
@@ -26,6 +26,11 @@ def div(a: float, b: float) -> float:
 
     return a / b
 
+def racineCarree(nb: float) -> float:
+     if nb < 0:
+	raise ValueError("La racine carrée d'un nombre négatif est impossible.")
+	
+     return math.sqrt(nb)
+
 def sin(nb: float):
     return math.sin(nb)
-	
