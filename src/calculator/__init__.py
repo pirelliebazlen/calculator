@@ -34,3 +34,6 @@ def racineCarree(nb: float) -> float:
 
 def sin(nb: float):
     return math.sin(nb)
+
+def cos(nb: floar):
+    return math.cos(nb)
