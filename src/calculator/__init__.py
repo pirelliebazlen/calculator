@@ -1,7 +1,7 @@
 """ Calculator methods """
 import math
 
-__version__ = "0.2.0"
+__version__ = "0.4.0"
 __all__ = ["add", "sub", "mul", "div","sin", "racineCarree"]
 
 
@@ -34,3 +34,6 @@ def racineCarree(nb: float) -> float:
 
 def sin(nb: float):
     return math.sin(nb)
+
+def cos(nb: floar):
+    return math.cos(nb)
